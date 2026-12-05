@@ -5,14 +5,14 @@
    "nickname": "爽翻天",
    "source": "history",
    "closeLeadCount": 16,
-   "lastFetched": 1796489340994,
+   "lastFetched": 1796514628038,
    "lastApiCount": 0
   },
   "5170016259600335617:current": {
    "nickname": "爽翻天",
    "source": "current",
    "closeLeadCount": 16,
-   "lastFetched": 1796489340994,
+   "lastFetched": 1796514628038,
    "lastApiCount": 174
   }
  },
@@ -3991,7 +3991,7 @@
    "status": "Partially Closed",
    "updateTime": 1796476143730,
    "leverage": "10",
-   "roi": "0.25364858",
+   "roi": "0.25030052",
    "portfolioId": "5170016259600335617",
    "source": "current",
    "firstArchived": 1796489340994
